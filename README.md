@@ -1,0 +1,2 @@
+# Ghost
+Just beginner
